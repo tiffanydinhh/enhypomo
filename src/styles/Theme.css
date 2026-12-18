@@ -1,0 +1,27 @@
+@font-face {
+    font-family: Capriola;
+    src: url("../fonts/Capriola-Regular.ttf");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: Karla;
+    src: url("../fonts/Karla-VariableFont_wght.ttf");
+    font-weight: normal;
+}
+
+:root {
+    /* Main hex colors */
+    --page-bg: #FAF9F6;
+    --text: #343231;
+    --error: #FF0000;
+    --link: #1D87B8;
+    --button: #C39C9D;
+    --dusty-pink: #E3CFD1;
+    --light-dusty-pink: #EDD4D7;
+    --medium-dust-pink: #BC8D8E;
+    --surface: #F1E1E2;
+    --surface-2: #F0F0F0;
+    --popup-bg: #C5A5A9;
+    --popup-button: #F1E1E2;
+}
